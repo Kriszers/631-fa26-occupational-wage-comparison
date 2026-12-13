@@ -4,3 +4,7 @@ __pycache__/
 .ipynb_checkpoints/
 .vscode/
 .env
+
+# Local OEWS downloads and extracted workbooks
+/data/*.xlsx
+/data/*.zip
